@@ -1,0 +1,8 @@
+,RunName,Seed,Person,Risk,Magni Risk,Severe Hypo,Hypo,TIR,Hyper,Severe Hyper,Rec,sim_name
+0,default_magni_adolescents,131,adolescent#006,4.4386,3.2498,0.0549,0.4178,82.0509,17.0912,0.3853,0.0,simulate_best
+1,default_magni_adolescents,131,adolescent#004,5.7506,5.0962,0.1983,1.0338,74.5453,23.5237,0.6989,0.0,simulate_best
+2,default_magni_adolescents,131,adolescent#003,4.6493,3.7451,0.1075,0.6754,79.2238,19.963,0.0302,0.0,simulate_best
+3,default_magni_adolescents,131,adolescent#007,8.801,8.5704,0.037,0.8882,71.1974,20.0605,7.817,0.0,simulate_best
+4,default_magni_adolescents,131,adolescent#001,2.2226,1.2117,0.0,0.0,95.4603,4.5397,0.0,0.0,simulate_best
+5,default_magni_adolescents,131,adolescent#002,79.8781,83.6029,0.0,0.6944,1.735,1.6532,95.9173,0.0,simulate_best
+6,default_magni_adolescents,131,all,17.6234,17.5793,0.0663,0.6183,67.3688,14.4719,17.4748,0.0,simulate_best

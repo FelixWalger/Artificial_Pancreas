@@ -1,0 +1,22 @@
+doodad not detected
+Traceback (most recent call last):
+  File "/rwthfs/rz/cluster/home/ig141422/Desktop/deep_rl_pip/lib/python3.8/site-packages/torch/serialization.py", line 309, in _check_seekable
+    f.seek(f.tell())
+AttributeError: 'NoneType' object has no attribute 'seek'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "rlkit_run.py", line 78, in <module>
+    bg_pred_model.load_state_dict(torch.load(args.model_path, map_location=torch.device(device)))
+  File "/rwthfs/rz/cluster/home/ig141422/Desktop/deep_rl_pip/lib/python3.8/site-packages/torch/serialization.py", line 699, in load
+    with _open_file_like(f, 'rb') as opened_file:
+  File "/rwthfs/rz/cluster/home/ig141422/Desktop/deep_rl_pip/lib/python3.8/site-packages/torch/serialization.py", line 236, in _open_file_like
+    return _open_buffer_reader(name_or_buffer)
+  File "/rwthfs/rz/cluster/home/ig141422/Desktop/deep_rl_pip/lib/python3.8/site-packages/torch/serialization.py", line 221, in __init__
+    _check_seekable(buffer)
+  File "/rwthfs/rz/cluster/home/ig141422/Desktop/deep_rl_pip/lib/python3.8/site-packages/torch/serialization.py", line 312, in _check_seekable
+    raise_err_msg(["seek", "tell"], e)
+  File "/rwthfs/rz/cluster/home/ig141422/Desktop/deep_rl_pip/lib/python3.8/site-packages/torch/serialization.py", line 305, in raise_err_msg
+    raise type(e)(msg)
+AttributeError: 'NoneType' object has no attribute 'seek'. You can only torch.load from a file that is seekable. Please pre-load the data into a buffer like io.BytesIO and try to load from it instead.

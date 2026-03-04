@@ -1,0 +1,43 @@
+# The Program to run
+program: rlkit_run.py
+
+# Method can be grid, random or bayes
+method: grid
+
+# Wandb Project this sweep is part of
+project: Artificial_Pancreas
+
+# Parameters space to search
+parameters:
+  base_name: #folder name and part of run name
+    value: clarke0.6_magni0.4
+  num_epochs:
+    value: 300
+  num_steps_per_epoch:
+    value: 5760
+  num_steps_per_eval:
+    value: 2880
+  num_eval_runs:
+    value: 50
+  n_sim_days:
+    value: 10
+  patient:
+    values:
+      # - 'adult#001'
+      # - 'adult#002'
+      - 'adult#005'
+      - 'adult#006'
+      - 'adult#008'
+      - 'adult#009'
+      - 'adult#010'
+  recommend_glucose:
+    value: 'off'# 'bg_low'
+  recommend_glucose_penalty:
+    value: 30
+  recommend_amount:
+    value: 15
+  reward_function:
+    values:
+      - 'clarke_magni_cgm'
+  seed_number:
+    value: 520 # todo: change me!

@@ -1,0 +1,33 @@
+program: blood_prediction_training_encoder_decoder.py
+method: bayes
+metric:
+    goal: minimize
+    name: RMSE_test
+parameters:
+    lstm_dropout:
+        values: [0.2, 0.25, 0.3, 0.4]
+    lstm_hidden_size:
+        values: [96, 128, 148, 200, 256]
+    lstm_num_layers:
+        values: [1]
+    learning_rate:
+        values: [0.001, 0.01, 0.0001]
+    batch_size:
+        values: [128, 256, 512]
+    scale_data:
+        values: [False, True]
+    pred_horizon:
+        values: [6]
+    inputs:
+        values: ['bg_ins']
+    model_type:
+        values: ['bilstm', 'cnn-lstm', 'lstm', 'lstm_seq2seq']
+    pred_input_size:
+        values: [48]
+    num_epochs:
+        values: [300]
+    loss_function:
+        values: ['RMSE', 'MSE', 'MAE']
+    training_type:
+        values: ['recursive', 'teacher_forcing', 'mixed_teacher_forcing']
+

@@ -1,0 +1,18 @@
+base_name: default-run-debug
+patient: 'adult#001'
+transfer_run: False
+transfer_init: ~ #'../data_from_runs/CompleteOutputJuli23/default_clarke_adults/default_clarke_adults;seed=121;person=adult#001;'
+#simulator:
+recommend_glucose: 'off'
+recommend_glucose_penalty: 60
+physical_activity: ~ #sportScenario
+include_hr_in_obsState: False
+#rl_algorithm:
+num_epochs: 2
+num_steps_per_epoch: 288
+num_steps_per_eval: 144
+num_eval_runs: 2
+n_sim_days: 10
+reward_function: risk_cgm
+reward_function_parameter: 2
+use_bg_prediction: False # don't change here, use other_old yml file

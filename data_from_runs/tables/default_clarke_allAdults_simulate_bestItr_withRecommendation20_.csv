@@ -1,0 +1,12 @@
+,RunName,Seed,Person,Risk,Magni Risk,Severe Hypo,Hypo,TIR,Hyper,Severe Hyper,Rec,sim_name
+0,default_clarke_allAdults,141,adult#004,3.7663,5.4149,0.009,1.1431,83.3167,15.0625,0.4688,-1,simulate_bestItr_withRecommendation20_
+1,default_clarke_allAdults,141,adult#003,4.477,6.1417,0.0556,1.4493,80.7639,16.8938,0.8375,-1,simulate_bestItr_withRecommendation20_
+2,default_clarke_allAdults,141,adult#008,2.7785,4.2494,0.0229,1.1069,89.2785,9.5354,0.0562,-1,simulate_bestItr_withRecommendation20_
+3,default_clarke_allAdults,141,adult#010,6.0275,7.1813,0.0,0.6854,75.3062,22.0507,1.9576,-1,simulate_bestItr_withRecommendation20_
+4,default_clarke_allAdults,141,adult#006,3.0676,4.5753,0.0576,1.6229,86.9417,11.3417,0.0361,-1,simulate_bestItr_withRecommendation20_
+5,default_clarke_allAdults,141,adult#001,5.2734,6.8645,0.0132,2.2111,76.8611,20.1639,0.7507,-1,simulate_bestItr_withRecommendation20_
+6,default_clarke_allAdults,141,adult#002,3.3237,5.5214,0.0299,1.9583,87.0688,10.8618,0.0812,-1,simulate_bestItr_withRecommendation20_
+7,default_clarke_allAdults,141,adult#005,4.5211,4.9053,0.0347,0.8507,78.5576,20.1486,0.4083,-1,simulate_bestItr_withRecommendation20_
+8,default_clarke_allAdults,141,adult#009,7.0202,6.608,0.0215,1.0201,66.9785,30.8028,1.1771,-1,simulate_bestItr_withRecommendation20_
+9,default_clarke_allAdults,141,adult#007,2.701,5.0999,0.0354,1.2583,89.3257,9.3694,0.0111,-1,simulate_bestItr_withRecommendation20_
+10,default_clarke_allAdults,141,all,4.2956,5.6562,0.028,1.3306,81.4399,16.6231,0.5785,-1,simulate_bestItr_withRecommendation20_

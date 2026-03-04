@@ -1,0 +1,39 @@
+#This is the example of the config file, with variable descriptions.
+name: Name of the experiment
+rl_algorithm:
+  reward_function: Name of the reward function
+  number_of_seeds: Number of random seeds in the experiment
+  reward_function_parameter: Reward function parameter
+  use_bg_prediction: Specify if using blood glucose prediction model
+  alpha_param: Alpha parameter used in average future reward function
+bg_prediction_model:
+  model_path: Path to the model that is used for BG predictions
+  x_scaler_path: Path to the x scaler that is used for BG predictions
+  y_scaler_path: Path to the y scaler that is used for BG predictions
+  pred_type: Type of the prediction # "replace", "append", "extra_feature_ones", "extra_feature_replace"
+  model_type: Type of the model # "lstm" / "bilstm"
+  model_parameters:
+    pred_input: Prediction window for the model
+    pred_horizon: Prediction horizon for the model
+    lstm_hidden_size: Size of the hidden layers in the model
+    lstm_num_layers: Number of lstm layers in the model
+    lstm_dropout: Dropout value
+    input_dim: Number of input features
+    output_dim: NUmber of output features
+
+
+# old:
+
+# parser.add_argument("--reward_function", help="Name of the reward function", default="magni_cgm")
+# parser.add_argument("--number_of_seeds", help="Number of random seeds in the experiment", default=1)
+# parser.add_argument("--reward_function_param", help="Reward function parameter", default=None)
+# parser.add_argument("--base_name", help="Name of the base experiment", default="default_results")
+#
+# parser.add_argument("--model_path", help="Path to the model that is used for BG predictions", default=None)
+# parser.add_argument("--use_bg_prediction", help="Specify if using blood glucose prediction model", default=False)
+# parser.add_argument("--x_scaler_path", help="Path to the x scaler that is used for BG predictions", default=None)
+# parser.add_argument("--y_scaler_path", help="Path to the y scaler that is used for BG predictions", default=None)
+# parser.add_argument("--pred_type", help="Type of the prediction", default=None)  # "replace", "append", "extra_feature_ones", "extra_feature_replace"
+# parser.add_argument("--alpha_param", help="Alpha parameter used in average future reward function", default=1)
+# parser.add_argument("--model_type", help="Type of the model", default="lstm")  # "lstm" / "bilstm"
+  

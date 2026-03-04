@@ -1,0 +1,25 @@
+name: newMSL
+channels:
+  - pytorch
+  - plotly
+  - anaconda
+  - conda-forge
+  - defaults
+dependencies:
+  - python
+  - pip
+  - pytorch
+  - matplotlib
+  - numpy
+  - scipy
+  - scikit-learn
+  - pandas
+  - seaborn
+  - ipython
+  - jupyter
+  - requests
+  - tqdm
+  - pip:
+      - gtimer
+      - networkx
+      - sockets

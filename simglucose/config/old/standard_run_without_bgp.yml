@@ -1,0 +1,7 @@
+name: standard_run_no_prediction
+rl_algorithm:
+  reward_function: magni_cgm
+  number_of_seeds: 1
+  reward_function_parameter: 2
+  use_bg_prediction: False
+  # alpha_param: 1

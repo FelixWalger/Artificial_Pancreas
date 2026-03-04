@@ -1,0 +1,4 @@
+,RunName,Seed,Person,sim_name,Risk,Magni Risk,Severe Hypo,Hypo,TIR,Hyper,Severe Hyper,avgBG,10Day insulin,Rec
+0,clarke_trainingBG_adults,141,adult#001,simulate_best_,5.8051,10.4074,2.2917,8.0319,73.1806,16.4083,0.0875,126.4502,105.4796,-1
+0,clarke_trainingBG_adults,141,adult#008,simulate_best_,3.2501,6.6041,0.7208,3.9292,86.9368,8.4132,0.0,121.4703,85.2236,-1
+0,clarke_trainingBG_adults,141,adult#009,simulate_best_,130.3274,350.2448,21.5139,3.5958,54.8938,19.6688,0.3278,113.7443,113.1665,-1

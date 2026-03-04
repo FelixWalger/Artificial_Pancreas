@@ -1,0 +1,24 @@
+# use prediction is not up to date
+
+name: standard_run_with_prediction
+number_of_seeds: 1
+reward_function: magni_cgm
+reward_function_parameter: 2
+use_bg_prediction: True
+rl_algorithm:
+  alpha_param: 1
+bg_prediction_model:
+  model_path: ../blood_glucose_prediction/final_models/pred_horizon_6/ohio/all_models_test_new_checkpoint_spring-sweep-102_20221208_033105.pt
+  x_scaler_path: ../blood_glucose_prediction/final_models/pred_horizon_6/ohio/all_models_test_new_spring-sweep-102_20221208_033105_std_scaler_x.bin
+  y_scaler_path: ../blood_glucose_prediction/final_models/pred_horizon_6/ohio/all_models_test_new_spring-sweep-102_20221208_033105_std_scaler_y.bin
+  pred_type: replace
+  model_type: bilstm
+  model_parameters:
+    pred_input: 48 
+    pred_horizon: 6
+    lstm_hidden_size: 128
+    lstm_num_layers: 1
+    lstm_dropout: 0.3
+    input_dim: 2
+    output_dim: 1
+  

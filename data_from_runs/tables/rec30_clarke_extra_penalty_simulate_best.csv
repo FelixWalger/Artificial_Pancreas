@@ -1,0 +1,2 @@
+,RunName,Seed,Person,sim_name,Risk,Magni Risk,Severe Hypo,Hypo,TIR,Hyper,Severe Hyper,avgBG,10Day insulin,Fails,Rec,risk_std_daily_intra_patient,TIR_std_daily_intra_patient
+0,rec30_clarke_extra_penalty,517,adult#001,simulate_best,4.3037,6.3407,0.0204,2.9784,80.8658,15.9059,0.2295,132.9608,113.11500000000001,0,41,1.035030183940626,5.734495041505928

@@ -1,0 +1,18 @@
+base_name: action_test
+patient: 'adolescent#007'
+transfer_run: False
+transfer_init: ~
+#simulator:
+recommend_glucose: 'off'
+recommend_glucose_penalty: 10
+physical_activity: ~
+include_hr_in_obsState: False
+#rl_algorithm:
+num_epochs: 200
+num_steps_per_epoch: 2880
+num_steps_per_eval: 2880
+num_eval_runs: 10
+n_sim_days: 10
+reward_function: risk_cgm
+reward_function_parameter: 2
+use_bg_prediction: False # don't change here, use other_old yml file

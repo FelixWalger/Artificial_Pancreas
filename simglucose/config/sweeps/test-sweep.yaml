@@ -1,0 +1,49 @@
+# The Program to run
+program: rlkit_run.py
+
+# Method can be grid, random or bayes
+method: grid
+
+# Wandb Project this sweep is part of
+project: test
+
+# Metric to optimize
+#metric:
+#  name: magni_risk
+#  goal: minimize
+
+# Parameters space to search
+parameters:
+  base_name:
+    value: test
+  #number_of_seeds:
+  #  value: 1 # not the actual numbers are important but only haw many numbers
+  num_epochs:
+    value: 200
+  num_steps_per_epoch:
+    value: 2880
+  num_steps_per_eval:
+    value: 2880
+  num_eval_runs:
+    value: 2
+  n_sim_days:
+    value: 5
+  patient:
+    values:
+      - 'adolescent#001'
+      - 'adolescent#007'
+      # - 'adult#001'
+  recommend_glucose:
+    values:
+      #- 'off'
+      - 'bg_low'
+  recommend_glucose_penalty:
+    values:
+      - 10
+  reward_function:
+    values:
+      - 'magni_cgm'
+      - 'risk'
+  seed:
+    value: 6666
+

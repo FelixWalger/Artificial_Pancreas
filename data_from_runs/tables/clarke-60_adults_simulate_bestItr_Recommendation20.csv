@@ -1,0 +1,12 @@
+,RunName,Seed,Person,Risk,Magni Risk,Severe Hypo,Hypo,TIR,Hyper,Severe Hyper,Rec,sim_name
+0,clarke-60_adults,131,adult#003,-1,-1,-1,-1,-1,-1,-1,-1,simulate_bestItr_Recommendation20
+1,clarke-60_adults,131,adult#007,-1,-1,-1,-1,-1,-1,-1,-1,simulate_bestItr_Recommendation20
+2,clarke-60_adults,131,adult#005,-1,-1,-1,-1,-1,-1,-1,-1,simulate_bestItr_Recommendation20
+3,clarke-60_adults,131,adult#010,-1,-1,-1,-1,-1,-1,-1,-1,simulate_bestItr_Recommendation20
+4,clarke-60_adults,131,adult#009,-1,-1,-1,-1,-1,-1,-1,-1,simulate_bestItr_Recommendation20
+5,clarke-60_adults,131,adult#002,-1,-1,-1,-1,-1,-1,-1,-1,simulate_bestItr_Recommendation20
+6,clarke-60_adults,131,adult#008,-1,-1,-1,-1,-1,-1,-1,-1,simulate_bestItr_Recommendation20
+7,clarke-60_adults,131,adult#004,-1,-1,-1,-1,-1,-1,-1,-1,simulate_bestItr_Recommendation20
+8,clarke-60_adults,131,adult#001,-1,-1,-1,-1,-1,-1,-1,-1,simulate_bestItr_Recommendation20
+9,clarke-60_adults,131,adult#006,-1,-1,-1,-1,-1,-1,-1,-1,simulate_bestItr_Recommendation20
+10,clarke-60_adults,131,all,-1,-1,-1,-1,-1,-1,-1,-1,simulate_bestItr_Recommendation20

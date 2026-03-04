@@ -1,0 +1,18 @@
+base_name: transfer_run
+patient: 'adult#001'
+transfer_run: True
+transfer_init: '../simglucose/output/default_clarke_allAdults/default_clarke_allAdults;seed=141;person=adult#008;'
+#simulator:
+recommend_glucose: 'bg_low' # 'off'
+recommend_glucose_penalty: 60
+physical_activity: ~
+include_hr_in_obsState: False
+#rl_algorithm:
+num_epochs: 2
+num_steps_per_epoch: 5760
+num_steps_per_eval: 2880
+num_eval_runs: 1
+n_sim_days: 10
+reward_function: magni_cgm
+reward_function_parameter: 2
+use_bg_prediction: False # don't change here

@@ -1,0 +1,43 @@
+# The Program to run
+program: rlkit_run.py
+
+# Method can be grid, random or bayes
+method: grid
+
+# Wandb Project this sweep is part of
+project: Artifical_Pancreas
+
+# Parameters space to search
+parameters:
+  base_name: #folder name and part of run name
+    value: rec15_adolescents
+  num_epochs:
+    value: 300
+  num_steps_per_epoch:
+    value: 5760
+  num_steps_per_eval:
+    value: 2880
+  num_eval_runs:
+    value: 20
+  n_sim_days:
+    value: 10
+  patient:
+    values:
+      - 'adolescent#001'
+      - 'adolescent#002'
+      - 'adolescent#003'
+      - 'adolescent#004'
+      - 'adolescent#006'
+      - 'adolescent#007'
+  recommend_glucose:
+    values:
+      - 'bg_low'
+  recommend_glucose_penalty:
+    value: 20
+  recommend_amount:
+    value: 15
+  reward_function:
+    values:
+      - 'risk'
+  seed_number:
+    value: 131 # todo: change me!

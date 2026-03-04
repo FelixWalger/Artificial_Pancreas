@@ -1,0 +1,11 @@
+,RunName,Seed,Person,Risk,Magni Risk,Severe Hypo,Hypo,TIR,Hyper,Severe Hyper,Rec,sim_name
+0,clarke-60_adults,131,adult#003,4.7307,6.9727,0.3731,2.4033,78.7997,17.9378,0.4861,0.0,simulate_best
+1,clarke-60_adults,131,adult#007,-1.0,-1.0,-1.0,-1.0,-1.0,-1.0,-1.0,-1.0,simulate_best
+2,clarke-60_adults,131,adult#005,4.8991,9.0184,1.4202,6.6224,77.6362,14.2654,0.0558,0.0,simulate_best
+3,clarke-60_adults,131,adult#009,13.4574,28.9446,3.688,5.7782,70.1273,20.0483,0.3581,0.0,simulate_best
+4,clarke-60_adults,131,adult#002,2.6221,6.1761,0.7053,3.2142,90.1831,5.8973,0.0,0.0,simulate_best
+5,clarke-60_adults,131,adult#008,8.6101,20.7611,1.2568,3.0072,86.1629,9.5731,0.0,0.0,simulate_best
+6,clarke-60_adults,131,adult#004,3.2836,5.156,0.1545,2.0534,84.4397,13.2816,0.0708,0.0,simulate_best
+7,clarke-60_adults,131,adult#001,5.2419,9.2195,1.0342,8.1665,74.4996,16.2534,0.0463,0.0,simulate_best
+8,clarke-60_adults,131,adult#006,3.1175,6.82,1.3106,4.9129,88.3435,5.433,0.0,0.0,simulate_best
+9,clarke-60_adults,131,all,5.7453,11.6336,1.2429,4.5198,81.274,12.8362,0.1271,0.0,simulate_best
